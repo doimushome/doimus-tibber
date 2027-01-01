@@ -1,0 +1,14 @@
+[extend]
+useDefault = true
+
+[allowlist]
+description = "Dependencies are not first-party source"
+paths = [
+  '''node_modules''',
+]
+
+[[rules]]
+id = "generic-api-key"
+  [rules.allowlist]
+  description = "Test fixtures use synthetic tokens and public demo values, not real credentials"
+  paths = ['''^test/''']

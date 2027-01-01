@@ -1,0 +1,22 @@
+{
+  "name": "doimus-tibber",
+  "version": "0.1.0",
+  "description": "Doimus plugin for Tibber — electricity consumption and dynamic prices via the official GraphQL API",
+  "license": "MIT",
+  "main": "src/index.js",
+  "doimus": {
+    "type": "native",
+    "host": "shared",
+    "test_action": "testConfig"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.js"
+  },
+  "dependencies": {},
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/doimushome/doimus-tibber.git"
+  },
+  "bugs": "https://github.com/doimushome/doimus-tibber/issues",
+  "homepage": "https://github.com/doimushome/doimus-tibber#readme"
+}

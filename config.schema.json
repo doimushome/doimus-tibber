@@ -1,0 +1,23 @@
+{
+  "schema": {
+    "type": "object",
+    "properties": {
+      "token": {
+        "title": "Tibber API token",
+        "type": "string",
+        "format": "password",
+        "description": "Personal access token from developer.tibber.com. It is stored encrypted on your hub."
+      },
+      "pollInterval": {
+        "title": "Poll interval (minutes)",
+        "type": "integer",
+        "default": 60,
+        "minimum": 15,
+        "maximum": 1440,
+        "advanced": true,
+        "description": "How often to refresh consumption and price data."
+      }
+    },
+    "required": ["token"]
+  }
+}
